@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- ci.yml's `gate` job gains `id-token: write`, so sdlc's scott-rules check can ask the Ashigaru Desk whether Scott approved a fenced rule change (a2271).
+
 ### Fixed
 - The image takes uv from PyPI, hash-locked in `container/build-requirements.txt` and installed
   with `--require-hashes`, instead of `COPY --from=ghcr.io/astral-sh/uv:latest`, an untrusted
